@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nature's Touch Nail Spa</title>
+  <meta name="description" content="Nature's Touch Nail Spa — professional manicures, pedicures, nail art, and nail care in a relaxing atmosphere." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="images/favicon.png" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero">Nature's Touch Nail Spa</a>
+      <nav class="nav" id="nav">
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#booking">Book</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Relax. Refresh. Reveal gorgeous nails.</h1>
+          <p>Professional manicures, pedicures, custom nail art, and safe nail care. Book your appointment today.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#booking">Book Now</a>
+            <a class="btn btn-outline" href="#services">View Services</a>
+          </div>
+          <ul class="hours">
+            <li><strong>Mon–Fri:</strong> 10am — 7pm</li>
+            <li><strong>Sat:</strong> 9am — 6pm</li>
+            <li><strong>Sun:</strong> Closed</li>
+          </ul>
+        </div>
+        <div class="hero-image" aria-hidden="true">
+          <!-- Replace with your own image in /images/hero.jpg -->
+          <img src="images/hero.jpg" alt="Hands with fresh manicure" />
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="container services">
+      <h2>Our Services</h2>
+      <p class="lead">High-quality products and safe hygiene practices.</p>
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="icon">💅</div>
+          <h3>Manicure</h3>
+          <p>Classic, gel, and luxe manicures with cuticle care and polish.</p>
+          <div class="price">From $25</div>
+        </article>
+
+        <article class="service-card">
+          <div class="icon">🦶</div>
+          <h3>Pedicure</h3>
+          <p>Soothing foot soak, exfoliation, and polish or gel finish.</p>
+          <div class="price">From $35</div>
+        </article>
+
+        <article class="service-card">
+          <div class="icon">🎨</div>
+          <h3>Nail Art</h3>
+          <p>Custom art, French, ombré, and rhinestone designs.</p>
+          <div class="price">From $10+</div>
+        </article>
+
+        <article class="service-card">
+          <div class="icon">🛡️</div>
+          <h3>Nail Repair & Care</h3>
+          <p>Strengthening treatments, repair, and professional advice.</p>
+          <div class="price">From $15</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery container">
+      <h2>Gallery</h2>
+      <p class="lead">A few recent looks. Replace these images with your photos.</p>
+      <div class="gallery-grid">
+        <img src="images/gallery1.jpg" alt="Gallery image 1" />
+        <img src="images/gallery2.jpg" alt="Gallery image 2" />
+        <img src="images/gallery3.jpg" alt="Gallery image 3" />
+        <img src="images/gallery4.jpg" alt="Gallery image 4" />
+      </div>
+    </section>
+
+    <section id="booking" class="container booking">
+      <h2>Book an Appointment</h2>
+      <p class="lead">Fill out the form and we'll confirm your booking.</p>
+      <form id="booking-form" class="form-grid" action="#" method="post" novalidate>
+        <label>
+          Full name
+          <input type="text" name="name" id="name" required placeholder="Your name" />
+        </label>
+
+        <label>
+          Phone or email
+          <input type="text" name="contact" id="contact" required placeholder="Phone or email" />
+        </label>
+
+        <label>
+          Service
+          <select name="service" id="service" required>
+            <option value="">Select a service</option>
+            <option>Manicure</option>
+            <option>Pedicure</option>
+            <option>Nail Art</option>
+            <option>Nail Repair & Care</option>
+          </select>
+        </label>
+
+        <label>
+          Preferred date & time
+          <input type="datetime-local" name="datetime" id="datetime" />
+        </label>
+
+        <label class="full">
+          Additional notes
+          <textarea name="notes" id="notes" rows="4" placeholder="e.g., color, allergies"></textarea>
+        </label>
+
+        <div class="form-actions full">
+          <button class="btn btn-primary" type="submit">Request Booking</button>
+          <small class="note">We will contact you to confirm your appointment.</small>
+        </div>
+      </form>
+      <div id="booking-response" class="booking-response" aria-live="polite"></div>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Contact & Location</h2>
+      <div class="contact-grid">
+        <div>
+          <p><strong>Address</strong><br />88-1320 Island Highway, Discovery Harbour<br />Campbell River, V9W 8C9</p>
+          <p><strong>Phone</strong><br /><a href="tel:+1234567890">+1 (234) 567-890</a></p>
+          <p><strong>Email</strong><br /><a href="mailto:hello@naturestouch.com">hello@naturestouch.com</a></p>
+          <p><strong>Hours</strong><br />Mon–Fri 10am–7pm • Sat 9am–6pm • Sun Closed</p>
+          <div class="social">
+            <a href="#" aria-label="Instagram">Instagram</a> • <a href="#" aria-label="Facebook">Facebook</a>
+          </div>
+        </div>
+        <div>
+          <!-- Optional: replace with your Google Maps embed -->
+          <div class="map-placeholder">
+            <p>Map placeholder — add your Google Maps iframe here.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Nature's Touch Nail Spa — All rights reserved.</p>
+      <p class="small">Built with care • Clean tools • Relaxing environment</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
